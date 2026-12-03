@@ -21,10 +21,13 @@ and when a page must change, live in the game's repository at
 
 - Every page carries the same header and footer; change them on all five.
 - The look follows the game's menu screens: off-white under three still pastel
-  clouds, the logo top-left with one text link top-right (`support` on the home
-  page, `back` elsewhere), uppercase headings, lowercase underlined text links,
-  and label-and-number rows like the menu's scores. On the home page the logo
-  carries the "daily challenge" ring, as the game's main menu does.
+  clouds, the logo top-left (linking home) with the page links top-right —
+  privacy policy, terms of service, support, the current one faded — uppercase
+  headings, lowercase underlined text links, and label-and-number rows like the
+  menu's scores. The footer carries only the contact and copyright lines.
+- After changing `assets/site.css`, bump the `?v=` on its link in every page:
+  Pages lets browsers cache a page for ten minutes, and a cached page paired
+  with a newer stylesheet renders broken.
 - Colours in `assets/site.css` are the game's own: background
   `PastelBackground.BACKGROUND_COLOR`, ink `SubgameRegistry.INK_COLOR`, the three
   sense words `SubgameRegistry.MARK_COLORS`, and the cloud colours from

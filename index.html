@@ -13,20 +13,18 @@
 <link rel="icon" type="image/png" href="/assets/icon-48.png">
 <link rel="apple-touch-icon" href="/assets/icon-180.png">
 <link rel="preload" href="/assets/google-sans-flex.woff" as="font" type="font/woff" crossorigin>
-<link rel="stylesheet" href="/assets/site.css">
+<link rel="stylesheet" href="/assets/site.css?v=4">
 </head>
 <body class="page-home">
 <div class="clouds" aria-hidden="true"><span class="peach"></span><span class="pink"></span><span class="blue"></span></div>
 
 <header class="top">
-<a class="mark" href="#daily" aria-label="The daily challenge">
-<svg class="ring" viewBox="0 0 152 152" aria-hidden="true">
-<image href="/assets/logo.png" x="42" y="35" width="68" height="82"/>
-<path id="ring-path" fill="none" d="M 26 76 A 50 58 0 1 1 126 76 A 50 58 0 1 1 26 76 A 50 58 0 1 1 126 76 A 50 58 0 1 1 26 76"/>
-<text><textPath href="#ring-path">daily challenge<animate attributeName="startOffset" from="0%" to="50%" dur="48s" repeatCount="indefinite"/></textPath></text>
-</svg>
-</a>
+<a class="mark" href="/" aria-label="Flair home"><img src="/assets/logo.png" alt="" width="68" height="82"></a>
+<nav class="links">
+<a href="/privacy-policy/">privacy policy</a>
+<a href="/terms-of-service/">terms of service</a>
 <a href="/support/">support</a>
+</nav>
 </header>
 
 <main>
@@ -53,48 +51,26 @@
 <img class="glyph" src="/assets/eyes.png" alt="" width="1200" height="440">
 <h3>eyes</h3>
 <p>Recreate a colour by mixing, adding or excluding others. Judge which of three is closest. Read a colour word painted in the wrong ink, and name the shape that is almost — but not quite — a square.</p>
-<p class="count">12 round types</p>
 </section>
 <section class="sense sense-ears" id="ears">
 <img class="glyph" src="/assets/ears.png" alt="" width="1200" height="440">
 <h3>ears</h3>
 <p>Count the notes in a chord. Say whether a triad is major or minor, or whether two notes are in tune. Stop a sliding tone at the pitch you were played, and dial a chord back note by note.</p>
-<p class="count">9 round types</p>
 </section>
 <section class="sense sense-rhythm" id="rhythm">
 <img class="glyph" src="/assets/rhythm.png" alt="" width="1200" height="440">
 <h3>rhythm</h3>
 <p>Tap a pattern back after hearing it once. Hold a button for exactly four seconds. Hear where a pulse groups itself in twos, threes or fours — and catch the single beat that lands a hair too early.</p>
-<p class="count">8 round types</p>
 </section>
 
 <h2 id="daily">The daily challenge</h2>
 <p>One run a day with all three senses mixed. Everyone gets the same rounds, and you get one try. Tap the words circling the logo to start, then see how you did against everyone else. A new one begins at midnight UTC. The daily challenge needs an internet connection; everything else plays offline.</p>
 
-<h2>By the numbers</h2>
-<ul class="rows">
-<li>senses<span class="number">3</span></li>
-<li>round types<span class="number">29</span></li>
-<li>languages<span class="number">7</span></li>
-<li>lives a run<span class="number">3</span></li>
-<li>daily challenge<span class="number">1</span></li>
-</ul>
-
-<h2>What it does not do</h2>
-<p>Flair has no sign-up, no profile and no social feed. It never opens your microphone, your camera or your location — it asks for none of those permissions. Your best scores and settings live in an encrypted file on your own device. The only thing the game sends us is an anonymous record of a finished run, so it can show you how you compare: no name, no account, nothing that could identify you.</p>
 </main>
 
 <footer>
-<ul class="choices">
-<li><a href="/privacy-policy/">privacy policy</a></li>
-<li><a href="/terms-of-service/">terms of service</a></li>
-<li><a href="/support/">support</a></li>
-</ul>
 <p>Flair is made by Stefany Dubovich. Questions and bug reports: <a href="mailto:flair.game.dev@gmail.com">flair.game.dev@gmail.com</a></p>
 <p>© 2026 Stefany Dubovich. All rights reserved.</p>
 </footer>
-<script>
-if (matchMedia("(prefers-reduced-motion: reduce)").matches) document.querySelector(".ring").pauseAnimations();
-</script>
 </body>
 </html>

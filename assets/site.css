@@ -81,22 +81,23 @@ body {
   align-items: flex-start;
   padding-top: clamp(1.75rem, 6vw, 3.5rem);
 }
-.top > a:last-child { font-size: 1.25rem; margin-top: 0.4rem; }
+.links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 0.6rem 1.75rem;
+  margin-top: 0.4rem;
+  font-size: 1.25rem;
+  text-align: right;
+}
+.links [aria-current="page"] { text-decoration-color: transparent; opacity: 0.45; }
+@media (max-width: 34rem) {
+  .links { flex-direction: column; align-items: flex-end; font-size: 1.125rem; }
+}
 
 .mark { display: block; line-height: 0; }
 .mark img { width: 4.25rem; height: auto; }
 
-.ring {
-  display: block;
-  width: 9.5rem;
-  margin: -2.25rem 0 0 -2.6rem;
-  overflow: visible;
-}
-.ring text {
-  font: 500 15px "Google Sans Flex", system-ui, sans-serif;
-  fill: var(--ink);
-  letter-spacing: 0.02em;
-}
 
 /* --- text: the game's headings, body and text buttons --- */
 
@@ -187,7 +188,6 @@ li::marker { color: var(--ink-soft); }
 .sense-eyes h3 { color: var(--eyes); }
 .sense-ears h3 { color: var(--ears); }
 .sense-rhythm h3 { color: var(--rhythm); }
-.sense .count { font-size: 0.95rem; color: var(--ink-soft); }
 
 /* --- the legal and support pages --- */
 
@@ -200,13 +200,11 @@ li::marker { color: var(--ink-soft); }
 /* --- footer --- */
 
 footer {
-  padding-top: 5rem;
+  padding-top: 4rem;
   padding-bottom: 3rem;
   font-size: 0.95rem;
   color: var(--ink-soft);
 }
-footer .choices { margin: 0 0 2rem; }
-footer .choices li { font-size: 1.125rem; color: var(--ink); }
 footer p { margin: 0 0 0.35rem; }
 
 @media (prefers-reduced-motion: reduce) {
