@@ -20,10 +20,15 @@ and when a page must change, live in the game's repository at
 ## Editing
 
 - Every page carries the same header and footer; change them on all five.
+- The look follows the game's menu screens: off-white under three still pastel
+  clouds, the logo top-left with one text link top-right (`support` on the home
+  page, `back` elsewhere), uppercase headings, lowercase underlined text links,
+  and label-and-number rows like the menu's scores. On the home page the logo
+  carries the "daily challenge" ring, as the game's main menu does.
 - Colours in `assets/site.css` are the game's own: background
-  `PastelBackground.BACKGROUND_COLOR`, ink `SubgameRegistry.INK_COLOR`, and the
-  three sense words `SubgameRegistry.MARK_COLORS`. Change them here when they
-  change there.
+  `PastelBackground.BACKGROUND_COLOR`, ink `SubgameRegistry.INK_COLOR`, the three
+  sense words `SubgameRegistry.MARK_COLORS`, and the cloud colours from
+  `shaders/code/pastel_blobs.gdshader`. Change them here when they change there.
 - `assets/google-sans-flex.woff` holds only the characters these pages use
   (Latin, plus common punctuation). A character outside it falls back to the
   system font; regenerate the subset from the game's font with fontTools if a

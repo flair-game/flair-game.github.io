@@ -16,60 +16,85 @@
 <link rel="stylesheet" href="/assets/site.css">
 </head>
 <body class="page-home">
+<div class="clouds" aria-hidden="true"><span class="peach"></span><span class="pink"></span><span class="blue"></span></div>
+
+<header class="top">
+<a class="mark" href="#daily" aria-label="The daily challenge">
+<svg class="ring" viewBox="0 0 152 152" aria-hidden="true">
+<image href="/assets/logo.png" x="42" y="35" width="68" height="82"/>
+<path id="ring-path" fill="none" d="M 26 76 A 50 58 0 1 1 126 76 A 50 58 0 1 1 26 76 A 50 58 0 1 1 126 76 A 50 58 0 1 1 26 76"/>
+<text><textPath href="#ring-path">daily challenge<animate attributeName="startOffset" from="0%" to="50%" dur="48s" repeatCount="indefinite"/></textPath></text>
+</svg>
+</a>
+<a href="/support/">support</a>
+</header>
 
 <main>
-<section class="hero">
-<img class="logo" src="/assets/logo.png" alt="" width="116" height="140">
-<h1>Flair</h1>
-<p class="aside"><em>Test your</em></p>
-<ul class="senses"><li style="color:#046381">eyes</li><li style="color:#7d2300">ears</li><li style="color:#957461">rhythm</li></ul>
-<p>A minimalist game of perception. Match a colour, count the notes in a chord, tap a rhythm back. Three senses, twenty-nine ways to be wrong, three lives, and one challenge a day that everyone plays the same.</p>
-<p><a href="https://play.google.com/store/apps/details?id=com.dubovich.flair">Get it on Google Play</a> · <a href="https://apps.apple.com/app/id6809522019">Download on the App Store</a></p>
-</section>
-<section>
+<h1>Test<br>your</h1>
+<ul class="rows">
+<li><a href="#eyes">eyes</a><span class="number">12</span></li>
+<li><a href="#ears">ears</a><span class="number">9</span></li>
+<li><a href="#rhythm">rhythm</a><span class="number">8</span></li>
+</ul>
+<p class="rows-caption">round types in each sense</p>
+
+<p class="lead">A minimalist game of perception. Match a colour, count the notes in a chord, tap a rhythm back. Three senses, twenty-nine ways to be wrong, three lives, and one challenge a day that everyone plays the same.</p>
+<ul class="choices">
+<li><a href="https://apps.apple.com/app/id6809522019">app store</a></li>
+<li><a href="https://play.google.com/store/apps/details?id=com.dubovich.flair">google play</a></li>
+</ul>
+
 <h2>How it plays</h2>
 <p>Every run is a sequence of short rounds. A countdown shrinks as you go and never quite runs out of pressure; a wrong answer costs one of your three lives. There is nothing to unlock, nothing to buy and nothing to read first — the round tells you what it wants in one line, and the rest is your senses against a clock.</p>
 <p>Colours are generated mathematically rather than picked from a palette, so no two rounds mix the same way. Every note you are tested on is synthesised by the game itself, one at a time, and the game never uses your microphone.</p>
-</section>
-<section class="cards">
+
 <h2>Three senses</h2>
-<article class="card">
+<section class="sense sense-eyes" id="eyes">
 <img class="glyph" src="/assets/eyes.png" alt="" width="1200" height="440">
-<h3>Eyes</h3>
+<h3>eyes</h3>
 <p>Recreate a colour by mixing, adding or excluding others. Judge which of three is closest. Read a colour word painted in the wrong ink, and name the shape that is almost — but not quite — a square.</p>
-<p class="aside"><em>12 round types</em></p>
-</article>
-<article class="card">
+<p class="count">12 round types</p>
+</section>
+<section class="sense sense-ears" id="ears">
 <img class="glyph" src="/assets/ears.png" alt="" width="1200" height="440">
-<h3>Ears</h3>
+<h3>ears</h3>
 <p>Count the notes in a chord. Say whether a triad is major or minor, or whether two notes are in tune. Stop a sliding tone at the pitch you were played, and dial a chord back note by note.</p>
-<p class="aside"><em>9 round types</em></p>
-</article>
-<article class="card">
+<p class="count">9 round types</p>
+</section>
+<section class="sense sense-rhythm" id="rhythm">
 <img class="glyph" src="/assets/rhythm.png" alt="" width="1200" height="440">
-<h3>Rhythm</h3>
+<h3>rhythm</h3>
 <p>Tap a pattern back after hearing it once. Hold a button for exactly four seconds. Hear where a pulse groups itself in twos, threes or fours — and catch the single beat that lands a hair too early.</p>
-<p class="aside"><em>8 round types</em></p>
-</article>
+<p class="count">8 round types</p>
 </section>
-<section>
-<h2>The daily challenge</h2>
+
+<h2 id="daily">The daily challenge</h2>
 <p>One run a day with all three senses mixed. Everyone gets the same rounds, and you get one try. Tap the words circling the logo to start, then see how you did against everyone else. A new one begins at midnight UTC. The daily challenge needs an internet connection; everything else plays offline.</p>
-</section>
-<section>
+
 <h2>By the numbers</h2>
-<ul class="stats"><li><span class="number">3</span> senses</li><li><span class="number">29</span> round types</li><li><span class="number">7</span> languages</li><li><span class="number">3</span> lives a run</li><li><span class="number">1</span> daily challenge</li></ul>
-</section>
-<section>
+<ul class="rows">
+<li>senses<span class="number">3</span></li>
+<li>round types<span class="number">29</span></li>
+<li>languages<span class="number">7</span></li>
+<li>lives a run<span class="number">3</span></li>
+<li>daily challenge<span class="number">1</span></li>
+</ul>
+
 <h2>What it does not do</h2>
 <p>Flair has no sign-up, no profile and no social feed. It never opens your microphone, your camera or your location — it asks for none of those permissions. Your best scores and settings live in an encrypted file on your own device. The only thing the game sends us is an anonymous record of a finished run, so it can show you how you compare: no name, no account, nothing that could identify you.</p>
-<p><a href="/privacy-policy/">Read the privacy policy</a></p>
-</section>
 </main>
+
 <footer>
-<p><a href="/privacy-policy/">Privacy policy</a> · <a href="/terms-of-service/">Terms of service</a> · <a href="/support/">Support</a></p>
+<ul class="choices">
+<li><a href="/privacy-policy/">privacy policy</a></li>
+<li><a href="/terms-of-service/">terms of service</a></li>
+<li><a href="/support/">support</a></li>
+</ul>
 <p>Flair is made by Stefany Dubovich. Questions and bug reports: <a href="mailto:flair.game.dev@gmail.com">flair.game.dev@gmail.com</a></p>
 <p>© 2026 Stefany Dubovich. All rights reserved.</p>
 </footer>
+<script>
+if (matchMedia("(prefers-reduced-motion: reduce)").matches) document.querySelector(".ring").pauseAnimations();
+</script>
 </body>
 </html>
