@@ -39,9 +39,16 @@ body {
 
 /* --- the menu's pastel clouds, held still --- */
 
+/* Safari draws the page under its translucent toolbars, outside the viewport a
+   fixed box is sized to, so the layer bleeds past both edges and each cloud is
+   placed back by the same --bleed. */
 .clouds {
+  --bleed: 50vh;
   position: fixed;
-  inset: 0;
+  top: calc(-1 * var(--bleed));
+  bottom: calc(-1 * var(--bleed));
+  left: 0;
+  right: 0;
   z-index: -1;
   overflow: hidden;
   pointer-events: none;
@@ -53,15 +60,15 @@ body {
   height: 90vmax;
 }
 .clouds .peach {
-  top: -38vmax; right: -30vmax;
+  top: calc(var(--bleed) - 38vmax); right: -30vmax;
   background: radial-gradient(closest-side, rgba(var(--cloud-peach), 0.55), rgba(var(--cloud-peach), 0));
 }
 .clouds .pink {
-  top: 18vh; left: -42vmax;
+  top: calc(var(--bleed) + 18vh); left: -42vmax;
   background: radial-gradient(closest-side, rgba(var(--cloud-pink), 0.5), rgba(var(--cloud-pink), 0));
 }
 .clouds .blue {
-  bottom: -46vmax; right: -24vmax;
+  bottom: calc(var(--bleed) - 46vmax); right: -24vmax;
   background: radial-gradient(closest-side, rgba(var(--cloud-blue), 0.75), rgba(var(--cloud-blue), 0));
 }
 .page-document .clouds { opacity: 0.6; }
