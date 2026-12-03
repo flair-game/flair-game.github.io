@@ -1,0 +1,3 @@
+# app-ads.txt for Flair, published at https://flair-game.github.io/app-ads.txt
+# Lists who may sell Flair's ad space (IAB Tech Lab app-ads.txt).
+[YANDEX APP-ADS LINES — copy them from the Yandex partner interface]
